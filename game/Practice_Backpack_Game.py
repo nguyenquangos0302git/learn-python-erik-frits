@@ -8,6 +8,13 @@ step_4 = '4. 🔎 Checking Backpack'
 step_5 = '5. 🤡 Dropped the Backpack Upside-Down ...'
 step_6 = '6. ➡️ Sorting Item'
 step_7 = '7. 🛌 Sleeping ...'
+step_8 = '8. 💍 Found Magic Ring And Coin Pouch'
+step_9 = '9. 💥 Half Backpack Contents Have Disappeared. Dam You Magic Ring ...'
+step_10 = '10. 💀 Bandits Attacked.'
+step_10_1 = 'Backpack Stolen...'
+
+kit = ['Sword', 'Armor', 'Shield', 'Potion']
+chest = ['Map', 'Potion', 'Compass', 'Potion']
 
 # 0️⃣ Start Backpack Game
 # --------------------------------------------------
@@ -50,7 +57,17 @@ print('-'*50)
 print(f'🎒{backpack}')
 print('-'*50)
 
-# 8️⃣ Found Magic-Ring
+# 8️⃣ Found Magic-Ring (insert, append)
+# --------------------------------------------------
+print(f'🎒{backpack}')
+print('-'*50)
+
+# 9️⃣ Half Backpack Contents Have Disappeared. Dam You Magic Ring ... (len, //, [start:end:step])
+# --------------------------------------------------
+print(f'🎒{backpack}')
+print('-'*50)
+
+# 🔟 Bandits Stole Empty Backpack (None)
 # --------------------------------------------------
 print(f'🎒{backpack}')
 print('-'*50)
