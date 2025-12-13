@@ -15,6 +15,8 @@ step_10_1 = 'Backpack Stolen...'
 
 kits = ['Sword', 'Armor', 'Shield', 'Potion']
 chests = ['Map', 'Potion', 'Compass', 'Potion']
+ring = 'Magic Ring'
+coin_pouch = ['Gold Coin', 'Silver Coin']
 
 # 0️⃣ Start Backpack Game
 # --------------------------------------------------
