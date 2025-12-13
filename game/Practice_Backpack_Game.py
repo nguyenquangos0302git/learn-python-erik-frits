@@ -13,8 +13,8 @@ step_9 = '9. 💥 Half Backpack Contents Have Disappeared. Dam You Magic Ring ..
 step_10 = '10. 💀 Bandits Attacked.'
 step_10_1 = 'Backpack Stolen...'
 
-kit = ['Sword', 'Armor', 'Shield', 'Potion']
-chest = ['Map', 'Potion', 'Compass', 'Potion']
+kits = ['Sword', 'Armor', 'Shield', 'Potion']
+chests = ['Map', 'Potion', 'Compass', 'Potion']
 
 # 0️⃣ Start Backpack Game
 # --------------------------------------------------
